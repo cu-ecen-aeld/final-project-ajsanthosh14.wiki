@@ -12,9 +12,9 @@ Please use these status icons for the status column:
 ## Project Backlog
 | Target Milestone | Status             | Owner            | Issue Link       |
 | ---------------- | -------------      | ---------------- | ---------------- |
-| Sprint 1         | :x:                | Jasan            | [ Yocto environment setup ](https://github.com/cu-ecen-aeld/final-project-jasan2303/issues/1) |
-| Sprint 1         | :x:                | Santhosh         | [ GStreamer UDP setup with VM ](https://github.com/cu-ecen-aeld/final-project-ajsanthosh14/issues/1) |
-| Sprint 2         | :x:                | Jasan            | [ GStreamer additions to image ](https://github.com/cu-ecen-aeld/final-project-jasan2303/issues/2) |
-| Sprint 2         | :x:                | Santhosh         | [ Video coding and testing on VM ](https://github.com/cu-ecen-aeld/final-project-ajsanthosh14/issues/2) |
-| Sprint 3         | :x:                | Jasan            | [ Server setup for video broadcasting ](https://github.com/cu-ecen-aeld/final-project-jasan2303/issues/3) |
+| Sprint 1         | :heavy_plus_sign:                | Jasan            | [ Yocto environment setup ](https://github.com/cu-ecen-aeld/final-project-jasan2303/issues/1) |
+| Sprint 1         | :heavy_plus_sign:                | Santhosh         | [ GStreamer UDP setup with VM ](https://github.com/cu-ecen-aeld/final-project-ajsanthosh14/issues/1) |
+| Sprint 2         | :red_circle:                | Jasan            | [ GStreamer additions to image ](https://github.com/cu-ecen-aeld/final-project-jasan2303/issues/2) |
+| Sprint 2         | :red_circle:                | Santhosh         | [ Video coding and testing on VM ](https://github.com/cu-ecen-aeld/final-project-ajsanthosh14/issues/2) |
+| Sprint 3         | :red_circle:                | Jasan            | [ Server setup for video broadcasting ](https://github.com/cu-ecen-aeld/final-project-jasan2303/issues/3) |
 | Sprint 3         | :x:                | Santhosh         | [ GStreamer setup for sink and testing ](https://github.com/cu-ecen-aeld/final-project-ajsanthosh14/issues/3) |
