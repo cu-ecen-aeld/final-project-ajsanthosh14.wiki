@@ -13,14 +13,15 @@ Physically, the client-side will be a desktop or laptop machine, where we will v
     * VLC      
     * GStreamer (reverse pipeline method)  
 
-## System Block Diagram
-![block_diagram](https://user-images.githubusercontent.com/47562746/160265392-cb48d0c3-5363-4c6d-9ef1-a40f80de28e5.png)
+## System Block Diagram 
+![block_diagram](https://user-images.githubusercontent.com/47562746/160265392-cb48d0c3-5363-4c6d-9ef1-a40f80de28e5.png)   
+[Reference](https://gstreamer.freedesktop.org/documentation/application-development/advanced/threads.html?gi-language=c)  
 
 # Target Build System
 We will be using Yocto as a target build system for the server. (Beaglebone Black)
 
 # Hardware Platform
-[BeagleBone Black](https://beagleboard.org/black)
+* [BeagleBone Black](https://beagleboard.org/black)
 
 # Open Source Projects Used
 * [GStreamer](https://gitlab.freedesktop.org/gstreamer/gstreamer)
