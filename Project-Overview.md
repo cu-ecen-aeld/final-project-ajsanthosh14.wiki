@@ -20,7 +20,7 @@ Physically, the client-side will be a desktop or laptop machine, where we will v
 We will be using Yocto as a target build system for the server. (Beaglebone Black)
 
 # Hardware Platform
-Beaglebone Black
+[BeagleBone Black](https://beagleboard.org/black)
 
 # Open Source Projects Used
 * [GStreamer](https://gitlab.freedesktop.org/gstreamer/gstreamer)
@@ -28,11 +28,15 @@ Beaglebone Black
 # Previously Discussed Content
 * Socket Server Programming
 * Cross-compilation of code for Yocto
-* Build scripts for Yocto
+* Build scripts for Yocto. 
+   
+The above content from the previously discussed topics is used to build custom Linux distribution for the project with some additions stated below. 
 
 # New Content
 * GStreamer
-* UDP Server-Client between Beaglebone Black and PC
+* UDP Server-Client between Beaglebone Black and PC. 
+
+GStreamer UDP sink-source setup is used to broadcast and stream video over UDP.
 
 # Shared Content
 We are not using any shared resources as of now.
