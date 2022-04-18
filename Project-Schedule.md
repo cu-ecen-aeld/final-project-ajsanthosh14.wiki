@@ -16,5 +16,5 @@ Please use these status icons for the status column:
 | Sprint 1         | :heavy_check_mark:                | Santhosh         | [ GStreamer UDP setup with VM ](https://github.com/cu-ecen-aeld/final-project-ajsanthosh14/issues/1) |
 | Sprint 2         | :heavy_check_mark:                | Jasan            | [ GStreamer additions to image ](https://github.com/cu-ecen-aeld/final-project-jasan2303/issues/2) |
 | Sprint 2         | :heavy_check_mark:                | Santhosh         | [ Video coding and testing on VM ](https://github.com/cu-ecen-aeld/final-project-ajsanthosh14/issues/2) |
-| Sprint 3         | :heavy_plus_sign:                | Jasan            | [ Server setup for video broadcasting ](https://github.com/cu-ecen-aeld/final-project-jasan2303/issues/3) |
-| Sprint 3         | :heavy_plus_sign:                | Santhosh         | [ GStreamer setup for sink and testing ](https://github.com/cu-ecen-aeld/final-project-ajsanthosh14/issues/3) |
+| Sprint 3         | :heavy_check_mark:                | Jasan            | [ Server setup for video broadcasting ](https://github.com/cu-ecen-aeld/final-project-jasan2303/issues/3) |
+| Sprint 3         | :heavy_check_mark:               | Santhosh         | [ GStreamer setup for sink and testing ](https://github.com/cu-ecen-aeld/final-project-ajsanthosh14/issues/3) |
