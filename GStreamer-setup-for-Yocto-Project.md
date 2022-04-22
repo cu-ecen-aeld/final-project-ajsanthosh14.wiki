@@ -33,7 +33,8 @@ TODO:
      4. Simple example to test a video only pipeline with openGL  
      5. Link to explore examples from project repo and their description  
 
-### Advanced GStreamer topics
+## Further reading 
+[Advanced GStreamer topics](https://github.com/cu-ecen-aeld/final-project-ajsanthosh14/wiki/Gstreamer-Advanced-Topics)
 
      
 
