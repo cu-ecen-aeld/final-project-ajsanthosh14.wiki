@@ -3,11 +3,21 @@ This page includes the procedure involved in setting up the Yocto build to fetch
 
 ## Introduction
 ### GStreamer
-TODO: To be updated!
+GStreamer is a library for constructing graphs of media-handling components. The applications it supports range from simple Ogg/Vorbis playback, audio/video streaming to complex audio (mixing) and video (non-linear editing) processing.
 
-TODO: Version and release information
+GStreamer is released under the LGPL. The 1. x series is API and ABI stable and supersedes the previous stable 0.10 series. Both can be installed in parallel.
 
-Links: To be updated!
+It works with all major operating systems like Linux, Windows, Android, and iOS. GStreamer uses its [plug-ins](https://gstreamer.freedesktop.org/documentation/plugins_doc.html?gi-language=c) to provide codecs, support for multiple container formats, filters, etc.
+
+[Read more..](https://gstreamer.freedesktop.org/)
+
+
+
+This page content is related to the build and use of GStreamer in Yocto Project distribution running on an ARM hardware architecture i.e, [BeagleBone Black](https://beagleboard.org/black)
+
+This example deals with:
+* [Yocto Project](https://www.yoctoproject.org/) (hardknott)
+* [GStreamer 1.0](https://gstreamer.freedesktop.org/documentation/tutorials/basic/index.html?gi-language=c)
 
 
 ### Build a custom Linux distribution with Yocto Project to support the###  GStreamer multimedia framework
@@ -35,6 +45,6 @@ TODO:
 
 ## Further reading 
 [Advanced GStreamer topics](https://github.com/cu-ecen-aeld/final-project-ajsanthosh14/wiki/Gstreamer-Advanced-Topics)
-
+[This page reference](https://medium.com/swlh/build-and-use-gstreamer-with-yocto-project-and-beaglebone-black-217d6822476d)
      
 
