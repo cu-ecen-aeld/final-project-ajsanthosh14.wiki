@@ -20,9 +20,23 @@ This example deals with:
 * [GStreamer 1.0](https://gstreamer.freedesktop.org/documentation/tutorials/basic/index.html?gi-language=c)
 
 
-### Build a custom Linux distribution with Yocto Project to support the###  GStreamer multimedia framework
+## Build a custom Linux distribution with Yocto Project to support the GStreamer multimedia framework
 
-Step 1: Setup Yocto build environment
+### Step 1: Setup Yocto build environment
+
+Since we already have a Yocto build environment setup from [Assignment-6](https://github.com/cu-ecen-aeld/final-project-jasan2303/tree/b1cc2a79a335646d3bac8ec6dae4d122c5b0d24c), we'll just clone the working Assignment-6 repository locally or continue with the Assignment-6 local repository (if there is no modifications have occurred later Assignment-6)
+
+Clone meta-layers of utility  
+
+`$ git clone — branch hardknott https://github.com/openembedded/meta-openembedded.git`
+
+`$ git clone — branch hardknott https://github.com/openembedded/openembedded-core.git`
+
+`$ git clone — branch hardknott https://github.com/meta-qt5/meta-qt5.git`  
+This adds the meta-layer which supports running Qt cross-platform applications on the device
+
+Note: We can find all the multimedia recipes inside `poky/meta/recipes-multimedia`
+
 
 Step 2: Source Poky and the necessary layers to build the GStreamer 
 
