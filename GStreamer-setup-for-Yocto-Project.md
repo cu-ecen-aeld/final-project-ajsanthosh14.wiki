@@ -245,17 +245,39 @@ Run the build script to build the Yocto Image
 
 ### Step 6: Deploy the .wic Image file to the micro SD card
 
+Copy the Yocto .wic image file locally and deploy the image to the micro SD card
+
+`sudo dd if=/build/tmp/deploy/images/beaglebone-yocto/core-image-aesd-beaglebone-yocto.wic of=/dev/sdc`  
+*WARNING: replace /dev/sdc with your sdcard device 
+
 ## Test GStreamer
 
-TODO: 
-     1. Verify the plugins  
-     2. fakesink test  
-     3. Test with videotestsrc (with HDMI)  
-     4. Simple example to test a video only pipeline with openGL  
-     5. Link to explore examples from project repo and their description  
+On successful boot we should see the login window, as below:  
+
+![Screenshot from 2022-04-24 17-40-07](https://user-images.githubusercontent.com/47562746/165001622-d6e48662-514b-43ca-9756-9513c50c561b.png)
+
+### 1. Verify the plugins 
+We can able to verify the presence of the required elements for the gst-pipelines with the gst-inspect command as below:   
+`gst-inspect-1.0 | grep fakesrc`  
+ 
+![Screenshot from 2022-04-24 17-47-34](https://user-images.githubusercontent.com/47562746/165001778-72c0f169-ded5-4611-9df1-3ab693621cc2.png)
+
+### 2. Fakesink test  
+We can verify the GStreamer pipeline working model with a basic pipeline with a fakesrc and a fakesink.
+
+`root@beaglebone-yocto:~# gst-launch-1.0 -v fakesrc silent=false num-buffers=3 ! fakesink silent=false`
+
+![Screenshot from 2022-04-24 17-51-17](https://user-images.githubusercontent.com/47562746/165001895-cb91b0cf-65c5-4ad7-95b6-8fdcaa88cf9f.png)
+
+If the output looks similar, then GStreamer is running correctly.
+ 
+### 3. Test with GStreamer test video 
+  
+### 4. Simple example to test a video only pipeline with openGL  
+### 5. Link to explore examples from project repo and their description  
 
 ## Further reading 
-[Advanced GStreamer topics](https://github.com/cu-ecen-aeld/final-project-ajsanthosh14/wiki/Gstreamer-Advanced-Topics)
+[Advanced GStreamer topics](https://github.com/cu-ecen-aeld/final-project-ajsanthosh14/wiki/Gstreamer-Advanced-Topics)     
 [This page reference](https://medium.com/swlh/build-and-use-gstreamer-with-yocto-project-and-beaglebone-black-217d6822476d)
      
 
