@@ -272,8 +272,29 @@ We can verify the GStreamer pipeline working model with a basic pipeline with a 
 If the output looks similar, then GStreamer is running correctly.
  
 ### 3. Test with GStreamer test video 
-  
-### 4. Simple example to test a video only pipeline with openGL  
+
+Server (on BeagleBone Black):  
+```
+$ gst-launch-1.0 -v videotestsrc  ! decodebin ! x264enc ! rtph264pay ! udpsink host=IP port=5000
+```
+Note: replace IP with TARGET IP ADDRESS
+
+Client (on PC):
+```
+$ gst-launch-1.0 -v udpsrc port=5000 caps="application/x-rtp, media=video, clock-rate=90000, encoding-name=(string)H264, payload=(int)96" ! rtph264depay ! decodebin ! videoconvert ! autovideosink sync=false
+```
+This will start viewing the streamed video from Beaglebone Black with openGL as shown below  
+
+### 4. A Simple example to test a video only pipeline with openGL    
+We can also use a custom video source by modifying the above server pipeline as below:   
+
+```
+$ gst-launch-1.0 -v filesrc location={PATH-TO-VIDEO}  ! decodebin ! x264enc ! rtph264pay ! udpsink host=IP port=5000
+```
+Note: replace {PATH-TO-VIDEO} by path to the video file.  
+
+An example is shown below:
+
 ### 5. Link to explore examples from project repo and their description  
 
 ## Further reading 
