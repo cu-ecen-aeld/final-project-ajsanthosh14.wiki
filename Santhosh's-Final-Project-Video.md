@@ -22,7 +22,7 @@ This covers the development, compiling, and testing of GStreamer pipelines and a
 * Demonstrates the working model with audio+video streaming with UDP unicast mode and the VLC with an open network stream setup to view the stream. 
 * Demonstrates the working model of the GStreamer server application to stream a video over UDP and VLC on the client end to view the stream.
 * Introduction to Real-Time Message Protocol
-* Overview of YOuTube live streaming engine.
+* Overview of YouTube live streaming engine.
 * GStreamer RTMP pipeline to stream audio+video file to YouTube live streaming server from BeagleBone Black.
 
 
@@ -44,4 +44,4 @@ The things I learned from this project are as follows:
 * Leant the differences between unicast and multicast broadcasting and their applications in use.
 * Learnt about online video streaming engines/server and their setup to source the stream using RTMP protocol.
 * With the development of the GStreamer server application I learned more about the pipeline construction and linking process by doing it manually to start and stop the stream.
-* Gain knowledge with setting up a VLC media player to view the online streams using different protocols and in different modes like with Open Network Streaming and/or with the support of an SDP file.
+* Gained knowledge with setting up a VLC media player to view the online streams using different protocols and in different modes like with Open Network Streaming and/or with the support of an SDP file.
