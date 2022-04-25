@@ -66,15 +66,15 @@ Once the streaming page goes live, from the STREAM SETTINGS shown below we can g
 ![You1](https://user-images.githubusercontent.com/47562746/165017040-a9590d64-4231-43c8-b5e1-21f8a34e6d76.png)
 
 
-In the rtmp pipeline given above the rtmpsink location is made up of the stream url and key, with we can get from stream setting shown above  i.e,
+In the rtmp pipeline given above the rtmpsink location is made up of the stream url and key, which we can get from the stream setting shown above. 
 
 `rtmpsink location = "STREAM_URL/STREAM_KEY" `
 
-Before the streaming engine starts receiving video source data the streaming window looks like below:
+Before the streaming engine starts receiving video source data, the streaming window looks like the below:
 
 ![newy2](https://user-images.githubusercontent.com/47562746/165017006-6a5912e8-ea14-4d36-8205-b6c51b9765f7.png)
 
-Once BeagleBone Black starts sending the video source to the YouTube streaming engine the stream goes live and can be analyzed as shown below:     
+Once BeagleBone Black starts sending the video source to the YouTube streaming engine, the stream goes live and can be analyzed as shown below:     
 The Stream can be shared with multiple viewers using the sharing link provided by the YouTube live stream.
 
 ![newY1](https://user-images.githubusercontent.com/47562746/165017872-8fa9bacf-28c7-4fbf-b6f1-8d1192fde774.png)
