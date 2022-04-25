@@ -275,7 +275,7 @@ If the output looks similar, then GStreamer is running correctly.
 
 Server (on BeagleBone Black):  
 ```
-$ gst-launch-1.0 -v videotestsrc  ! decodebin ! x264enc ! rtph264pay ! udpsink host=IP port=5000
+$ gst-launch-1.0 -v videotestsrc  ! decodebin !  videoconvert ! x264enc ! video/x-h264 ! rtph264pay ! udpsink host=IP port=5000
 ```
 Note: replace IP with TARGET IP ADDRESS
 
@@ -289,7 +289,7 @@ This will start viewing the streamed video from Beaglebone Black with openGL as 
 We can also use a custom video source by modifying the above server pipeline as below:   
 
 ```
-$ gst-launch-1.0 -v filesrc location={PATH-TO-VIDEO}  ! decodebin ! x264enc ! rtph264pay ! udpsink host=IP port=5000
+$ gst-launch-1.0 -v filesrc location={PATH-TO-VIDEO}  ! decodebin !  videoconvert ! x264enc ! video/x-h264 ! rtph264pay ! udpsink host=IP port=5000
 ```
 Note: replace {PATH-TO-VIDEO} by path to the video file.  
 
