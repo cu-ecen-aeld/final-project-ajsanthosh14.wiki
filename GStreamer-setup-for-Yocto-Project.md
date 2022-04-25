@@ -322,6 +322,5 @@ Example 2: We can also use application to stream video
 [Read more about application development](https://gstreamer.freedesktop.org/documentation/application-development/index.html?gi-language=c)
 ## Further reading 
 [Advanced GStreamer topics](https://github.com/cu-ecen-aeld/final-project-ajsanthosh14/wiki/Gstreamer-Advanced-Topics)     
-[This page reference](https://medium.com/swlh/build-and-use-gstreamer-with-yocto-project-and-beaglebone-black-217d6822476d)
      
 
