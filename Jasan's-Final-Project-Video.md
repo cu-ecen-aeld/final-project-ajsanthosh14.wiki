@@ -13,7 +13,7 @@ This covers the development of custom Linux distribution for the project using Y
 
 # Video Outline
 
-Video link:
+[Jasan 's AESD final project demo video](https://o365coloradoedu-my.sharepoint.com/:v:/g/personal/sasa4448_colorado_edu/EQLOBZ5PhJhLifzWPkDDq2oBV5qHlghYQzD-cUlKHbTmZw?e=VG6uMp)
 
 ### This video demonstrates:
 * Yocto image boot sequence on the hardware i.e., BeagleBone Black.
@@ -30,4 +30,9 @@ Video link:
 * Matching the functionality of the pipeline working on VM with the build.
 
 ## Lessons Learnt 
+
+  1. Adding external layers to the yocto image
+  2. Creating a SDcard with working bootable custom linux distribution.
+  3. Adding internet connectivity via ethernet to the build.
+  4. Setting up external extra package configurations to already added layers to the image by modifying local configuration file
 
