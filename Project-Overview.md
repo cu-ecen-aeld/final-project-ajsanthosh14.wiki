@@ -56,5 +56,10 @@ We are not using any shared resources as of now.
     * GStreamer UDP source and sink setup.
     * Video coding and Server-Client code. 
 
+# Student Video Demos
+
+* [Jasan's Final Project Video](https://github.com/cu-ecen-aeld/final-project-ajsanthosh14/wiki/Jasan's-Final-Project-Video)
+* [Santhosh's Final Project Video](https://github.com/cu-ecen-aeld/final-project-ajsanthosh14/wiki/Santhosh's-Final-Project-Video)
+
 # Schedule Page
 [Link to schedule](https://github.com/cu-ecen-aeld/final-project-ajsanthosh14/wiki/Project-Schedule)
