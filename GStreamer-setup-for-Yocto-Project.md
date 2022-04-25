@@ -283,7 +283,9 @@ Client (on PC):
 ```
 $ gst-launch-1.0 -v udpsrc port=5000 caps="application/x-rtp, media=video, clock-rate=90000, encoding-name=(string)H264, payload=(int)96" ! rtph264depay ! decodebin ! videoconvert ! autovideosink sync=false
 ```
-This will start viewing the streamed video from Beaglebone Black with openGL as shown below  
+This will start viewing the streamed video from Beaglebone Black with openGL as shown below: 
+   
+![Screenshot from 2022-04-24 18-31-48](https://user-images.githubusercontent.com/47562746/165003456-14b4c67f-db51-4a6b-8ac3-5156e980b4de.png)
 
 ### 4. A Simple example to test a video only pipeline with openGL    
 We can also use a custom video source by modifying the above server pipeline as below:   
@@ -295,8 +297,29 @@ Note: replace {PATH-TO-VIDEO} by path to the video file.
 
 An example is shown below:
 
-### 5. Link to explore examples from project repo and their description  
+![Screenshot from 2022-04-24 18-34-26](https://user-images.githubusercontent.com/47562746/165003568-313fe2ee-16b0-4335-b0ce-110cc2a1f61b.png)
 
+### 5. Link to explore more examples
+
+Example 1: Video + Audio streaming
+* [Server script](https://github.com/cu-ecen-aeld/final-project-ajsanthosh14/blob/main/gst-pipelines/unicast/serverPL2.sh)
+* Client: We can setup VLC to view the video on PC 
+ 
+Step 1: (In VLC) Media -> Open Network Stream   
+
+Step 2: Enter udp://@:PORT    
+
+As shown below:   
+
+![image](https://user-images.githubusercontent.com/47562746/165003821-73b14a89-d2e6-4e10-9d29-030aff7b5c0a.png)
+
+Example 2: We can also use application to stream video
+
+* [Server application](https://github.com/cu-ecen-aeld/final-project-ajsanthosh14/blob/main/scripts/server.c)
+
+* Client: VLC (Setup as explained above)
+
+[Read more about application development](https://gstreamer.freedesktop.org/documentation/application-development/index.html?gi-language=c)
 ## Further reading 
 [Advanced GStreamer topics](https://github.com/cu-ecen-aeld/final-project-ajsanthosh14/wiki/Gstreamer-Advanced-Topics)     
 [This page reference](https://medium.com/swlh/build-and-use-gstreamer-with-yocto-project-and-beaglebone-black-217d6822476d)
