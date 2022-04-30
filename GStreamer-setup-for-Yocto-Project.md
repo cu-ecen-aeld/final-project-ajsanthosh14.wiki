@@ -73,27 +73,6 @@ BBLAYERS ?= " \
 ### Step 4: Modify build.sh to specify the features
 
 ```
-git submodule init
-git submodule sync
-git submodule update
-
-# local.conf won't exist until this step on first execution
-source poky/oe-init-build-env
-
-CONFLINE="MACHINE = \"beaglebone-yocto\""
-
-cat conf/local.conf | grep "${CONFLINE}" > /dev/null
-local_conf_info=$?
-
-if [ $local_conf_info -ne 0 ];then
-	echo "Append ${CONFLINE} in the local.conf file"
-	echo ${CONFLINE} >> conf/local.conf
-	
-else
-	echo "${CONFLINE} already exists in the local.conf file"
-fi
-
-# To create image 
 IMAGE="IMAGE_FSTYPES = \"wic.bz2\""
 
 cat conf/local.conf | grep "${IMAGE}" > /dev/null
@@ -105,18 +84,12 @@ if [ $local_image_info -ne 0 ];then
 else
 	echo "${IMAGE} already exists in the local.conf file"
 fi
+```
+
+IMAGE: TODO
 
 
-bitbake-layers show-layers | grep "meta-aesd" > /dev/null
-layer_info=$?
-
-if [ $layer_info -ne 0 ];then
-	echo "Adding meta-aesd layer"
-	bitbake-layers add-layer ../meta-aesd
-else
-	echo "meta-aesd layer already exists"
-fi
-
+```
 #Add wifi support
 DISTRO_F="DISTRO_FEATURES:append = \" wifi\""
 
@@ -129,8 +102,11 @@ if [ $local_distro_info -ne 0 ];then
 else
 	echo "${DISTRO_F} already exists in the local.conf file"
 fi
+```
 
+WIFI SUPPORT: TODO
 
+```
 #add firmware support and wifi details, add camera related package support
 IMAGE_ADD="IMAGE_INSTALL:append = \"	v4l-utils python3 ntp wpa-supplicant 
 							  fbida fbgrab ffmpeg imagemagick gstreamer1.0 
@@ -163,7 +139,12 @@ if [ $local_licn_info -ne 0 ];then
 else
 	echo "${LICENCE} already exists in the local.conf file"
 fi
+```
 
+GStreamer PACKAGES: TODO
+
+
+```
 # Adding required gstreamer Package_configs for x264 to local.conf file
 cat conf/local.conf | grep "x264" > /dev/null
 local_licn_info=$?
@@ -174,7 +155,11 @@ if [ $local_licn_info -ne 0 ];then
 else
          echo " x264 package congigurations already exists in local.conf"
 fi
+```
+X264: TODO
 
+
+```
 # Adding required gstreamer Package_configs for voaacenc to local.conf file
 cat conf/local.conf | grep " voaacenc" > /dev/null
 local_licn_info=$?
@@ -185,7 +170,10 @@ if [ $local_licn_info -ne 0 ];then
 else
          echo " voaacenc package congigurations already exists in local.conf"
 fi
+```
+VOAACENC: TODO
 
+```
 # Adding required gstreamer Package_configs for rtmp to local.conf file
 cat conf/local.conf | grep " rtmp" > /dev/null
 local_licn_info=$?
@@ -197,7 +185,10 @@ else
          echo " rtmp package congigurations already exists in local.conf"
 fi
 
+```
+RTMP:TODO
 
+```
 #Add meta-oe from openembedded
 bitbake-layers show-layers | grep "meta-oe" > /dev/null
 layer_oe_info=$?
@@ -208,18 +199,11 @@ if [ $layer_oe_info -ne 0 ];then
 else
 	echo "meta-oe layer already exists"
 fi
+```
+META OE: TODO
 
-#Add meta-python from openembedded
-bitbake-layers show-layers | grep "meta-python" > /dev/null
-layer_python_info=$?
 
-if [ $layer_python_info -ne 0 ];then
-	echo "Adding meta-python layer"
-	bitbake-layers add-layer ../meta-openembedded/meta-python
-else
-	echo "meta-python layer already exists"
-fi
-
+```
 #Add meta-networking from openembedded
 bitbake-layers show-layers | grep "meta-networking" > /dev/null
 layer_networking_info=$?
@@ -230,10 +214,10 @@ if [ $layer_networking_info -ne 0 ];then
 else
 	echo "meta-networking layer already exists"
 fi
-
-set -e
-bitbake core-image-aesd
 ```
+NETWORK: TODO
+
+
 [build.sh](https://github.com/cu-ecen-aeld/final-project-jasan2303/blob/master/build.sh)
 
 Yocto will look for these packages in the meta-layers specified in bblayer.conf and perform several tasks upon them, in the end, adding these as ready to use in the Yocto Image.
@@ -247,8 +231,8 @@ Run the build script to build the Yocto Image
 
 Copy the Yocto .wic image file locally and deploy the image to the micro SD card
 
-`sudo dd if=/build/tmp/deploy/images/beaglebone-yocto/core-image-aesd-beaglebone-yocto.wic of=/dev/sdc`  
-*WARNING: replace /dev/sdc with your sdcard device 
+`sudo dd if=/build/tmp/deploy/images/beaglebone-yocto/core-image-aesd-beaglebone-yocto.wic of=/dev/sdx`  
+*WARNING: replace /dev/sdx with your sdcard device 
 
 ## Test GStreamer
 
