@@ -72,6 +72,7 @@ BBLAYERS ?= " \
 
 ### Step 4: Modify build.sh to specify the features
 
+To create a bootable image in the format WIC.bz2.   
 ```
 IMAGE="IMAGE_FSTYPES = \"wic.bz2\""
 
@@ -86,11 +87,8 @@ else
 fi
 ```
 
-IMAGE: TODO
-
-
+To add wifi support:   
 ```
-#Add wifi support
 DISTRO_F="DISTRO_FEATURES:append = \" wifi\""
 
 cat conf/local.conf | grep "${DISTRO_F}" > /dev/null
@@ -104,10 +102,8 @@ else
 fi
 ```
 
-WIFI SUPPORT: TODO
-
+Add GStreamer supported packages and plugins required to support GStreamer pipeline elements in the built Yocto Image:
 ```
-#add firmware support and wifi details, add camera related package support
 IMAGE_ADD="IMAGE_INSTALL:append = \"	v4l-utils python3 ntp wpa-supplicant 
 							  fbida fbgrab ffmpeg imagemagick gstreamer1.0 
             				  gstreamer1.0-plugins-good gstreamer1.0-plugins-base  
@@ -140,10 +136,16 @@ else
 	echo "${LICENCE} already exists in the local.conf file"
 fi
 ```
+Most of the plugins required for the basic video transmission pipelines are in [gst-plugins-good](https://gstreamer.freedesktop.org/modules/gst-plugins-good.html) and [gst-plugins-ugly](https://gstreamer.freedesktop.org/modules/gst-plugins-ugly.html) package.   
+Read more about plugins [here](https://gstreamer.freedesktop.org/modules/).
 
-GStreamer PACKAGES: TODO
 
 
+If any plugins are missing from the packages we installed above.   
+The individual plugins can be installed as below.   
+Here we are installing three such plugins required for our pipeline i.e., x264, voaacenc, and RTMP.   
+
+x264:
 ```
 # Adding required gstreamer Package_configs for x264 to local.conf file
 cat conf/local.conf | grep "x264" > /dev/null
@@ -156,9 +158,7 @@ else
          echo " x264 package congigurations already exists in local.conf"
 fi
 ```
-X264: TODO
-
-
+VOAACENC:
 ```
 # Adding required gstreamer Package_configs for voaacenc to local.conf file
 cat conf/local.conf | grep " voaacenc" > /dev/null
@@ -171,8 +171,8 @@ else
          echo " voaacenc package congigurations already exists in local.conf"
 fi
 ```
-VOAACENC: TODO
 
+RTMP:
 ```
 # Adding required gstreamer Package_configs for rtmp to local.conf file
 cat conf/local.conf | grep " rtmp" > /dev/null
@@ -186,8 +186,8 @@ else
 fi
 
 ```
-RTMP:TODO
 
+To add meta open embedded layer to the build. Since we are using multimedia and other such supported sub-layers from meta openembedded. We need to add these layers to the build.   
 ```
 #Add meta-oe from openembedded
 bitbake-layers show-layers | grep "meta-oe" > /dev/null
@@ -200,9 +200,8 @@ else
 	echo "meta-oe layer already exists"
 fi
 ```
-META OE: TODO
 
-
+To add a meta networking layer to the build.
 ```
 #Add meta-networking from openembedded
 bitbake-layers show-layers | grep "meta-networking" > /dev/null
@@ -215,10 +214,8 @@ else
 	echo "meta-networking layer already exists"
 fi
 ```
-NETWORK: TODO
 
-
-[build.sh](https://github.com/cu-ecen-aeld/final-project-jasan2303/blob/master/build.sh)
+Note: Complete [build.sh](https://github.com/cu-ecen-aeld/final-project-jasan2303/blob/master/build.sh) script.    
 
 Yocto will look for these packages in the meta-layers specified in bblayer.conf and perform several tasks upon them, in the end, adding these as ready to use in the Yocto Image.
 
