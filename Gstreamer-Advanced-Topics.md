@@ -39,7 +39,7 @@ This plugin reads data from a local or remote location specified by an URI. This
 
 RTMP plugins are included with the [gst-plugins-bad](https://gstreamer.freedesktop.org/modules/gst-plugins-bad.html) by installing this package to our build will help to use RTMP elements in our pipeline. Alternatively, we can also install only RTMP plugins instead of using the bad-plugins package.
 
-Read more about [GStreamer RTMP from Bad Plug-ins](https://gstreamer.freedesktop.org/documentation/rtmp/index.html?gi-language=c)
+Read more about [GStreamer RTMP](https://gstreamer.freedesktop.org/documentation/rtmp/index.html?gi-language=c)
 
 ## Example setup to use RTMP
 
